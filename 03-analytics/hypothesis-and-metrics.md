@@ -1,33 +1,28 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** A recruiter at a regional health system who drafts about 40 job descriptions a month with a general AI assistant and posts them through her ATS.
+- **Goal , what this user is ultimately trying to achieve:** She wants to post inclusive job descriptions quickly, without having to justify every requirement to hiring managers and compliance.
+- **Friction / moment of misery , the specific pain blocking their goal:** She asked the AI three times to drop a degree requirement. It kept offering "or equivalent experience" with no source for what counts as equivalent. She couldn't defend that to compliance, so she gave up and posted "Bachelor's degree preferred."
+- **Current workaround , the external tool or manual process they rely on (M2):** She starts from last year's posting. She opens the previous job description for the role. Its requirements, including the degree, become her starting point. She pastes it into a general AI assistant. She asks ChatGPT to refresh it and make it more inclusive. The wording improves, but the degree requirement stays. She argues with the AI, three times. First she asks it to remove the degree, then to explain what "equivalent" means. Each answer gives requirements with no source, such as "2 to 4 years in a related field." She checks O*NET when someone pushes back. When a hiring manager or compliance asks for justification, she looks up the role's "typical education needed." That field supports keeping the degree rather than removing it. She falls back to a compromise. She changes "required" to "Bachelor's degree preferred," which feels inclusive and needs no defense. She pastes the result into Workday and posts it (inferred). The compromise becomes next year's starting posting, and the cycle repeats.
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** AI tools are writing job descriptions right now, and without O@W's data they fill in degree requirements from old postings, leaving recruiters with no evidence to remove them while competitors' data becomes the default that locks the paper ceiling into hiring.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** AI is becoming the default way job descriptions get written, so now is the moment for the O@W MCP to give recruiters' AI tools Opportunity@Work's data on the skills each role needs and the experience that counts in place of a degree, before degree-first defaults are locked into hiring and STARs are shut out at scale.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** (See Snapshot 1 uplodated): Recruiters are not using many of the main features; this confirms they are burdened by tools they don't use.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** (See Snapshot 2): Source-label review is a huge time suck; the time taken for each step is much higher than the benchmark. The workflow is too manual right now, and each step feels more arduous than it needs to.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** (See Snapshot 3): Recruiter NPS has collapsed; The cell that maps best to the recruiter friction is reporting, source labels, and templates, all of which are related to source-label review.
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** She asked the AI three times to drop a degree requirement. It kept offering "or equivalent experience" with no source for what counts as equivalent. She couldn't defend that to compliance, so she gave up and posted "Bachelor's degree preferred."
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** Average time spent reviewing source labels is 13.8 minutes, 10.8 minutes above benchmark time.
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** A recruiter at a regional health system who drafts about 40 job descriptions a month with a general AI assistant and posts them through her ATS.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Recruiters spend time verifying sourcing for data and can't tell what is verifiable or where O@W information comes from.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Reviewing source labels should decrease, leading to ultimately more jobs posted to ATS systems with no degree required.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Proportion of jobs posted to ATS systems in a 30-day window with no degree required using O@W's connector.
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Total jobs posted to the ATS system.
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 30 days
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on the gap between the benchmark (3 min) and the current time it takes to review source labels (13.8 min), as well as the input from interviews of recruiters, I believe that solving clarifying source labels and adding clear sourcing information for recruiters will result in more opportunity for STARs. This will be measured by the proportion of jobs posted to ATS systems in a 30-day window with no degree required that use O@W's connector via MCP. I will protect total jobs posted to the ATS ssytem and will make a go/no-go decision after 30 days.
